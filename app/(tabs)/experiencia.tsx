@@ -2,7 +2,7 @@ import { Button, Linking, StyleSheet, Text, View } from 'react-native';
 
 export default function Experiencia() {
   const abrirVideo = () => {
-    Linking.openURL('https://www.youtube.com/watch?v=TU_VIDEO');
+    Linking.openURL('https://drive.google.com/file/d/17FkuaQvm2-euIWFCtXzGkPkVhksTfviZ/view');
   };
 
   return (
